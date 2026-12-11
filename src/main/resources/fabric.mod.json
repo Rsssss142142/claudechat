@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "claudechat",
+  "version": "${version}",
+  "name": "Claude Chat",
+  "description": "Ask Claude questions from in-game chat with /ask. Client-side only.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.claudechat.ClaudeChatClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
